@@ -113,3 +113,10 @@ Plain HTML, CSS and JavaScript with no build step and no dependencies. Data is k
 With Bengali, Hindi or Nepali selected, PDFs are drawn as page pictures so the letters join correctly. English PDFs are unchanged. The footer stays English ("Spend by Susmoy. Built on GitHub") with page numbers. Text in translated PDFs can't be selected or copied.
 
 `translation-review.csv` lists every screen text in English, Bengali, Hindi and Nepali for a native speaker to check.
+
+## Desktop version (v 2026.11.29-a)
+On screens 1000 px wide or more, the same app shows a side menu, an "Add transaction" button at the top, and forms open as centered windows. Phones keep the original layout.
+
+- Shortcuts: **N** add a transaction, **1-5** switch screens, **Esc** close a window.
+- Install on a computer: in Chrome or Edge click the install icon in the address bar; in Safari on Mac use File, then Add to Dock.
+- Move data between devices: Settings, Back up on one device, then Restore backup from file on the other. Invoices have their own backup and restore.
