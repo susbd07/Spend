@@ -120,3 +120,25 @@ On screens 1000 px wide or more, the same app shows a side menu, an "Add transac
 - Shortcuts: **N** add a transaction, **1-5** switch screens, **Esc** close a window.
 - Install on a computer: in Chrome or Edge click the install icon in the address bar; in Safari on Mac use File, then Add to Dock.
 - Move data between devices: Settings, Back up on one device, then Restore backup from file on the other. Invoices have their own backup and restore.
+
+## Project screen (v 2026.11.30-a)
+Items that have payments are shown first, biggest first, with a subtotal per category. Items with no payments are tucked behind **Show all items (N unpaid)**; opening it reveals the unpaid items and the **Add cost item** buttons. A new project with nothing paid opens expanded.
+
+## Wallets (v 2026.11.30-b)
+Optional. Settings, then **Set up wallets**, creates **Cash** and **Credit card**; add Bank, Mobile wallet or Debit card any time.
+
+- **Opening balances** are counted from the "Tracking since" date. Older entries never change your balances.
+- **Picker:** expenses, income, project payments and trip completion ask which wallet is used and remember your last choice. **Not tracked** keeps the old behaviour (method chips such as bKash).
+- **Credit card:** set a limit, statement day and due day. Spending raises what you owe; the card shows owed, available and next due.
+- **Pay card bill** and **Transfer money** move money between wallets and do not count as spending.
+- **Currencies:** a wallet holds BDT, USD or both. If you spend in a currency the wallet does not hold, it is converted with the saved rate (editable per entry).
+- **Warnings:** a gentle note if a wallet goes below zero or a card passes its limit. It never blocks an entry.
+- **Set actual balance** records an adjustment so the app matches your real balance.
+- **Hide balances** masks every wallet amount.
+- Turning wallets off removes balances and transfers; your entries stay.
+
+## Wallets, Round 2: statement matching
+Open a wallet and press **Match statement**. Choose the period (cards start at the last statement date), type the balance printed on your statement, and tick the entries that appear on it. The app shows its own balance at the end date, the difference, and how many entries you ticked. If the statement is higher, **Add missing entry** opens a new entry already filled with the difference. **Save check** remembers the result; the wallet then shows "Last statement check" and a ✓ on ticked entries. Everything is manual: no bank files or SMS are read. Translated in Bengali, Hindi and Nepali.
+
+## App lock
+Settings → App lock. Optional, off by default. Choose a 4–6 digit PIN and, if your device supports it, Face ID / fingerprint / Touch ID. The app then asks to unlock when you open it, hides its contents in the app switcher, and re-locks after you leave it (immediately, after 1 minute, or after 5 minutes). Five wrong PINs pause tries for 30 seconds. "Forgot PIN?" can remove the lock with Face ID / fingerprint, or erase this device's data (restore from a backup afterwards). The lock settings are kept separately from your data, so they are not included in backups. It is a door lock, not encryption: your phone passcode remains the main protection. Needs the https page (GitHub Pages is fine).
